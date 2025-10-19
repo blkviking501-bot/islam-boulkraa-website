@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISLAM BOULKRAA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>ISLAM BOULKRAA</h1>
+    <p>لاعب كرة سلة محترف ومبرمج ويب</p>
+  </header>
+
+  <nav>
+    <a href="#about">عنّي</a>
+    <a href="#skills">مهاراتي</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>عنّي</h2>
+    <p>أنا <strong>إسلام بولقراء</strong>، لاعب كرة سلة لدى فريق <strong>تاسوست</strong> في مدينة <strong>جيجل</strong>. 
+    أصلي من <strong>الجمعة بني حبيبي</strong> وعمري <strong>17 سنة</strong>. 
+    أبلغ طولي <strong>1.95 متر</strong> وأعتبر نفسي لاعبًا محترفًا في كرة السلة ومبرمجًا في تقنيات الويب HTML و CSS و JavaScript.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>مهاراتي</h2>
+    <ul>
+      <li>🏀 لاعب كرة سلة محترف</li>
+      <li>💻 مبرمج HTML و CSS و JavaScript</li>
+      <li>📱 تصميم واجهات ويب أنيقة ومتجاوبة</li>
+      <li>🎯 العمل الجماعي والانضباط الرياضي</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>تواصل معي</h2>
+    <p>للتواصل معي عبر فيسبوك اضغط على الزر أدناه 👇</p>
+    <button onclick="openFacebook()">صفحتي على فيسبوك</button>
+  </section>
+
+  <footer>
+    <p>© 2025 ISLAM BOULKRAA | جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #5a189a);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: #c77dff;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #240046;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #c77dff;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  color: #c77dff;
+  margin-bottom: 20px;
+}
+
+.about, .skills, .contact {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #10002b;
+  color: #ccc;
+  font-size: 14px;
+}
+
+button {
+  background-color: #5a189a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #c77dff;
+}
+function openFacebook() {
+  window.open('https://www.facebook.com/profile.php?id=61575356107075', '_blank');
+}
